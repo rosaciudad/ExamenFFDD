@@ -1,5 +1,87 @@
 ---
-title: "Examen"
-output: html_document
+title: "Fuentes de Datos Biomédicos y Web Semántica"
+subtitle: "Examen 1C"
+author: "Nombre y apellidos: __________________________"
+date: |
+  `r paste0("Curso ", format(Sys.Date(), "%Y"), "–", as.integer(format(Sys.Date(), "%Y")) + 1)`
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    theme: readable
+    number_sections: false
+lang: es
 ---
+
+# IMPORTACIÓN DE DATOS
+
+## IMPORTACIÓN DE PACIENTES
+
+```         
+library(tidyverse)
+library(jsonlite)
+library(tidyjson)
+JSON<-fromJSON("INPUT/DATA/pacientes.json", simplifyVector= FALSE)
+
+JSON%>%
+spread_all()%>%
+gather_object()%>%
+json_types()%>%
+count(name,type)
+
+#LIMPIEZA
+
+JSON_new<-JSON%>%
+spread_all()%>%
+rename(paciente_id=id_paciente)%>%
+as_tibble()
+```
+
+El archivo contiene 40 pacientes. Si vemos la salida del bloque de código inferior vemos que ingreso es un objeto anidado que cuenta a su vez, con las variables dias de ingreso y estancia
+
+## IMPORTACIÓN DE ANALÍTICAS
+
+```         
+library(readr)
+CSV<- read_delim("INPUT/DATA/analiticas.csv",
+                      delim = ";", escape_double = FALSE, trim_ws = TRUE,
+                      col_types = cols(
+                       hemoglobina = readr::col_double()
+                      ))
+                      
+CSV_new<-CSV%>%
+as_tibble()
+```  
+
+# UNIÓN DE TABLAS
+
+```
+Union<-left_join(x=JSON_new, y=CSV_new, by="paciente_id", relationship="one-to-many")
+
+View(Union)
+
+Union2<- inner_join(x=JSON_new, y=CSV_new, by= "paciente_id", relationship="one-to-many")
+View(Union2)
+```
+
+a) Los pacientes que faltan son justo los tes últimos los de ID 38, 39 y 40 que tienen valores ausentes. Flatan en el left join por esto mismo
+b) El número de filas es mayor pq hay pacientes que tienen más de una analítica hecha lo que hace que el número de filas aumente.
+c)Son los que van del 41 al 44, no aparecen pq no existen en el JSON
+
+# GRÁFICO
+
+```
+x11()
+
+ggplot(data=union, aes(x=sexo)+
+geom_bar()+
+facet_wrap(facets = vars(drv), nrow = 1)+
+labs(
+x="Sexo"
+y="Valor de la analitica"
+)
+
+
+
+```
 
