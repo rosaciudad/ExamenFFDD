@@ -1,0 +1,442 @@
+[
+  {
+    "id_paciente": "P001",
+    "sexo": "Mujer",
+    "edad": 42,
+    "imc": 34.7,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Endocrinología",
+      "dias_estancia": 4
+    }
+  },
+  {
+    "id_paciente": "P002",
+    "sexo": "Mujer",
+    "edad": 84,
+    "imc": 31.3,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Endocrinología",
+      "dias_estancia": 2
+    }
+  },
+  {
+    "id_paciente": "P003",
+    "sexo": "Mujer",
+    "edad": 36,
+    "imc": 31.9,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Cardiología",
+      "dias_estancia": 2
+    }
+  },
+  {
+    "id_paciente": "P004",
+    "sexo": "Hombre",
+    "edad": 79,
+    "imc": 23.8,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Endocrinología",
+      "dias_estancia": 4
+    }
+  },
+  {
+    "id_paciente": "P005",
+    "sexo": "Mujer",
+    "edad": 63,
+    "imc": 24.8,
+    "fumador": true,
+    "ingreso": {
+      "servicio": "Endocrinología",
+      "dias_estancia": 14
+    }
+  },
+  {
+    "id_paciente": "P006",
+    "sexo": "Mujer",
+    "edad": 75,
+    "imc": 24.8,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Medicina Interna",
+      "dias_estancia": 3
+    }
+  },
+  {
+    "id_paciente": "P007",
+    "sexo": "Mujer",
+    "edad": 78,
+    "imc": 32.4,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Cardiología",
+      "dias_estancia": 6
+    }
+  },
+  {
+    "id_paciente": "P008",
+    "sexo": "Hombre",
+    "edad": 39,
+    "imc": 25.2,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Endocrinología",
+      "dias_estancia": 12
+    }
+  },
+  {
+    "id_paciente": "P009",
+    "sexo": "Hombre",
+    "edad": 43,
+    "imc": 30.3,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Cardiología",
+      "dias_estancia": 13
+    }
+  },
+  {
+    "id_paciente": "P010",
+    "sexo": "Hombre",
+    "edad": 79,
+    "imc": 25.3,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Medicina Interna",
+      "dias_estancia": 6
+    }
+  },
+  {
+    "id_paciente": "P011",
+    "sexo": "Mujer",
+    "edad": 52,
+    "imc": 21.1,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Cardiología",
+      "dias_estancia": 1
+    }
+  },
+  {
+    "id_paciente": "P012",
+    "sexo": "Mujer",
+    "edad": 75,
+    "imc": 33.1,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Endocrinología",
+      "dias_estancia": 5
+    }
+  },
+  {
+    "id_paciente": "P013",
+    "sexo": "Hombre",
+    "edad": 82,
+    "imc": 26.1,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Endocrinología",
+      "dias_estancia": 6
+    }
+  },
+  {
+    "id_paciente": "P014",
+    "sexo": "Hombre",
+    "edad": 41,
+    "imc": 20.4,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Medicina Interna",
+      "dias_estancia": 4
+    }
+  },
+  {
+    "id_paciente": "P015",
+    "sexo": "Hombre",
+    "edad": 61,
+    "imc": 22,
+    "fumador": true,
+    "ingreso": {
+      "servicio": "Medicina Interna",
+      "dias_estancia": 14
+    }
+  },
+  {
+    "id_paciente": "P016",
+    "sexo": "Hombre",
+    "edad": 84,
+    "imc": 22.1,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Cardiología",
+      "dias_estancia": 6
+    }
+  },
+  {
+    "id_paciente": "P017",
+    "sexo": "Mujer",
+    "edad": 71,
+    "imc": 30.4,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Cardiología",
+      "dias_estancia": 13
+    }
+  },
+  {
+    "id_paciente": "P018",
+    "sexo": "Mujer",
+    "edad": 39,
+    "imc": 29.3,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Medicina Interna",
+      "dias_estancia": 14
+    }
+  },
+  {
+    "id_paciente": "P019",
+    "sexo": "Mujer",
+    "edad": 77,
+    "imc": 23.4,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Medicina Interna",
+      "dias_estancia": 2
+    }
+  },
+  {
+    "id_paciente": "P020",
+    "sexo": "Hombre",
+    "edad": 63,
+    "imc": 29,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Endocrinología",
+      "dias_estancia": 2
+    }
+  },
+  {
+    "id_paciente": "P021",
+    "sexo": "Mujer",
+    "edad": 38,
+    "imc": 25.9,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Endocrinología",
+      "dias_estancia": 14
+    }
+  },
+  {
+    "id_paciente": "P022",
+    "sexo": "Hombre",
+    "edad": 65,
+    "imc": 33.7,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Endocrinología",
+      "dias_estancia": 14
+    }
+  },
+  {
+    "id_paciente": "P023",
+    "sexo": "Hombre",
+    "edad": 51,
+    "imc": 20.8,
+    "fumador": true,
+    "ingreso": {
+      "servicio": "Endocrinología",
+      "dias_estancia": 2
+    }
+  },
+  {
+    "id_paciente": "P024",
+    "sexo": "Hombre",
+    "edad": 42,
+    "imc": 24.5,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Cardiología",
+      "dias_estancia": 15
+    }
+  },
+  {
+    "id_paciente": "P025",
+    "sexo": "Hombre",
+    "edad": 43,
+    "imc": 21.9,
+    "fumador": true,
+    "ingreso": {
+      "servicio": "Cardiología",
+      "dias_estancia": 9
+    }
+  },
+  {
+    "id_paciente": "P026",
+    "sexo": "Hombre",
+    "edad": 37,
+    "imc": 19.9,
+    "fumador": true,
+    "ingreso": {
+      "servicio": "Medicina Interna",
+      "dias_estancia": 8
+    }
+  },
+  {
+    "id_paciente": "P027",
+    "sexo": "Hombre",
+    "edad": 63,
+    "imc": 28.4,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Cardiología",
+      "dias_estancia": 1
+    }
+  },
+  {
+    "id_paciente": "P028",
+    "sexo": "Mujer",
+    "edad": 81,
+    "imc": 21.4,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Medicina Interna",
+      "dias_estancia": 11
+    }
+  },
+  {
+    "id_paciente": "P029",
+    "sexo": "Mujer",
+    "edad": 57,
+    "imc": 21.7,
+    "fumador": true,
+    "ingreso": {
+      "servicio": "Medicina Interna",
+      "dias_estancia": 7
+    }
+  },
+  {
+    "id_paciente": "P030",
+    "sexo": "Hombre",
+    "edad": 75,
+    "imc": 32.2,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Cardiología",
+      "dias_estancia": 10
+    }
+  },
+  {
+    "id_paciente": "P031",
+    "sexo": "Hombre",
+    "edad": 72,
+    "imc": 26.5,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Endocrinología",
+      "dias_estancia": 13
+    }
+  },
+  {
+    "id_paciente": "P032",
+    "sexo": "Mujer",
+    "edad": 70,
+    "imc": 21.2,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Medicina Interna",
+      "dias_estancia": 9
+    }
+  },
+  {
+    "id_paciente": "P033",
+    "sexo": "Hombre",
+    "edad": 59,
+    "imc": 28.6,
+    "fumador": true,
+    "ingreso": {
+      "servicio": "Medicina Interna",
+      "dias_estancia": 10
+    }
+  },
+  {
+    "id_paciente": "P034",
+    "sexo": "Mujer",
+    "edad": 65,
+    "imc": 32.2,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Medicina Interna",
+      "dias_estancia": 7
+    }
+  },
+  {
+    "id_paciente": "P035",
+    "sexo": "Hombre",
+    "edad": 49,
+    "imc": 26.2,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Cardiología",
+      "dias_estancia": 9
+    }
+  },
+  {
+    "id_paciente": "P036",
+    "sexo": "Mujer",
+    "edad": 35,
+    "imc": 20,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Endocrinología",
+      "dias_estancia": 7
+    }
+  },
+  {
+    "id_paciente": "P037",
+    "sexo": "Mujer",
+    "edad": 58,
+    "imc": 25.6,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Endocrinología",
+      "dias_estancia": 13
+    }
+  },
+  {
+    "id_paciente": "P038",
+    "sexo": "Hombre",
+    "edad": 78,
+    "imc": 26.9,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Medicina Interna",
+      "dias_estancia": 13
+    }
+  },
+  {
+    "id_paciente": "P039",
+    "sexo": "Mujer",
+    "edad": 40,
+    "imc": 19.7,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Medicina Interna",
+      "dias_estancia": 8
+    }
+  },
+  {
+    "id_paciente": "P040",
+    "sexo": "Hombre",
+    "edad": 79,
+    "imc": 26,
+    "fumador": false,
+    "ingreso": {
+      "servicio": "Medicina Interna",
+      "dias_estancia": 12
+    }
+  }
+]
