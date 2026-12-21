@@ -64,9 +64,9 @@ Union2<- inner_join(x=JSON_new, y=CSV_new, by= "paciente_id", relationship="one-
 View(Union2)
 ```
 
-a) Los pacientes que faltan son justo los tes últimos los de ID 38, 39 y 40 que tienen valores ausentes. Flatan en el left join por esto mismo
-b) El número de filas es mayor pq hay pacientes que tienen más de una analítica hecha lo que hace que el número de filas aumente.
-c)Son los que van del 41 al 44, no aparecen pq no existen en el JSON
+a) Los pacientes que faltan son justo los tes últimos los de ID 38, 39 y 40 que tienen valores ausentes. Flatan en el left join por esto mismo, pq tienen valores ausentes y el inner join no los cuenta
+b) El número de filas es mayor pq hay pacientes que tienen más de una analítica hecha lo que hace que el número de filas aumente, pq esos pacientes están repetidos.
+c)Son los que van del 41 al 44, no aparecen pq no existen en el JSON, por lo tanto es imposible unirlos a través del identificador porque no tienen
 
 # GRÁFICO
 
