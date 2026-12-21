@@ -9,7 +9,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
 
 
-<meta name="author" content="Nombre y apellidos: __________________________" />
+<meta name="author" content="Nombre y apellidos: Rosa Isabel Ciudad García" />
 
 
 <title>Fuentes de Datos Biomédicos y Web Semántica</title>
@@ -1493,7 +1493,7 @@ border-radius: 0px;
 <h1 class="title toc-ignore">Fuentes de Datos Biomédicos y Web
 Semántica</h1>
 <h3 class="subtitle">Examen 1C</h3>
-<h4 class="author">Nombre y apellidos: __________________________</h4>
+<h4 class="author">Nombre y apellidos: Rosa Isabel Ciudad García</h4>
 <h4 class="date"><p>Curso 2026–2027</p></h4>
 
 </div>
@@ -1513,6 +1513,9 @@ spread_all()%&gt;%
 gather_object()%&gt;%
 json_types()%&gt;%
 count(name,type)
+
+#o bien:
+#hay_arrays(JSON)
 
 #LIMPIEZA
 
@@ -1534,43 +1537,58 @@ CSV&lt;- read_delim(&quot;INPUT/DATA/analiticas.csv&quot;,
                       ))
                       
 CSV_new&lt;-CSV%&gt;%
-as_tibble()</code></pre>
+as_tibble()
+str(CSV_new)</code></pre>
 </div>
 </div>
 <div id="unión-de-tablas" class="section level1">
 <h1>UNIÓN DE TABLAS</h1>
 <pre><code>Union&lt;-left_join(x=JSON_new, y=CSV_new, by=&quot;paciente_id&quot;, relationship=&quot;one-to-many&quot;)
 
-View(Union)
+#View(Union)
 
 Union2&lt;- inner_join(x=JSON_new, y=CSV_new, by= &quot;paciente_id&quot;, relationship=&quot;one-to-many&quot;)
-View(Union2)</code></pre>
+#View(Union2)</code></pre>
 <ol style="list-style-type: lower-alpha">
-<li>Los pacientes que faltan son justo los tes últimos los de ID 38, 39
-y 40 que tienen valores ausentes. Flatan en el left join por esto mismo,
-pq tienen valores ausentes y el inner join no los cuenta</li>
-<li>El número de filas es mayor pq hay pacientes que tienen más de una
-analítica hecha lo que hace que el número de filas aumente, pq esos
-pacientes están repetidos. c)Son los que van del 41 al 44, no aparecen
-pq no existen en el JSON, por lo tanto es imposible unirlos a través del
-identificador porque no tienen</li>
+<li><p>Los pacientes que faltan son justo los tres últimos los de ID 38,
+39 y 40 que tienen valores ausentes. Flatan en el inner_join por esto
+mismo, pq este tipo de join elimina los registros con valores
+nulos.</p></li>
+<li><p>El número de filas es mayor pq hay pacientes que tienen más de
+una analítica hecha lo que hace que el número de filas aumente, pq esos
+pacientes están repetidos, pero salen 2 veces en las tablas.</p></li>
 </ol>
+<p>c)Son los que van del 41 al 44, no aparecen pq no existen en el JSON,
+por lo tanto es imposible unirlos a través del identificador porque no
+tienen.</p>
 </div>
 <div id="gráfico" class="section level1">
 <h1>GRÁFICO</h1>
 <pre><code>x11()
-Union%&gt;%
-ggplot(aes(x= sexo,y= c(colesterol, glucosa, hemoglobina))) +
-  geom_boxplot(alpha = 0.85, outlier.alpha = 0.4)+
+ggplot(data=Union, aes(x= sexo)) +
+  geom_boxplot(alpha = 0.85, outlier.alpha = 0.4, colour=factor(ingreso.servicio))+
   scale_fill_brewer(palette = &quot;Set2&quot;) +
   labs(
     x = &quot;Sexo&quot;,
     y = &quot;Valor Analítica&quot;
+    colour= &quot;Servicio de ingreso&quot;
   )+
-  facet_wrap(facets = vars(drv), nrow = 1)+
+  facet_wrap(facets = c(colesterol, glucosa, hemoglobina), nrow = 1)+
   theme_classic() +
   theme(legend.position = &quot;none&quot;)
-
+</code></pre>
+</div>
+<div id="funcion" class="section level1">
+<h1>FUNCION</h1>
+<p>Función que mira si hay arrays y y describe la estructura de un
+JSON</p>
+<pre><code>hay_arrays&lt;-function(JSON){
+JSON%&gt;%
+spread_all()%&gt;%
+gather_object()%&gt;%
+json_types()%&gt;%
+count(name,type)
+}
 </code></pre>
 </div>
 

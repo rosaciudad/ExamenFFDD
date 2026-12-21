@@ -1,7 +1,7 @@
 ---
 title: "Fuentes de Datos Biomédicos y Web Semántica"
 subtitle: "Examen 1C"
-author: "Nombre y apellidos: __________________________"
+author: "Nombre y apellidos: Rosa Isabel Ciudad García"
 date: |
   `r paste0("Curso ", format(Sys.Date(), "%Y"), "–", as.integer(format(Sys.Date(), "%Y")) + 1)`
 output:
@@ -28,6 +28,9 @@ spread_all()%>%
 gather_object()%>%
 json_types()%>%
 count(name,type)
+
+#o bien:
+#hay_arrays(JSON)
 
 #LIMPIEZA
 
@@ -87,7 +90,18 @@ ggplot(data=Union, aes(x= sexo)) +
   theme_classic() +
   theme(legend.position = "none")
 
-
 ```
 
+# FUNCION
+Función que mira si hay arrays y y describe la estructura de un JSON
 
+```
+hay_arrays<-function(JSON){
+JSON%>%
+spread_all()%>%
+gather_object()%>%
+json_types()%>%
+count(name,type)
+}
+
+```
